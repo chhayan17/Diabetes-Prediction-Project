@@ -11,7 +11,9 @@ import pandas as pd
 from typing import Optional
 
 # Paths (relative to backend/ root; adjust if needed)
-_ARTIFACTS = os.path.join(os.path.dirname(__file__), "artifacts")
+_ARTIFACTS = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "..", "artifacts")
+)
 
 # Lazy-loaded singletons
 _model        = None
