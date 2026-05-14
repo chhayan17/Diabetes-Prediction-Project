@@ -38,7 +38,7 @@ FEATURE_META = {
 }
 
 FEATURE_COLS = list(FEATURE_META.keys())
-TARGET_COL = "Diabetes_012"
+TARGET_COL = "Diabetes_binary"
 
 # Features to scale (numeric + ordinal, skip pure binaries)
 SCALE_COLS = ["BMI", "MentHlth", "PhysHlth", "GenHlth", "Age", "Education", "Income"]
