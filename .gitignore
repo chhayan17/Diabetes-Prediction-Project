@@ -6,3 +6,4 @@ __pycache__/
 *.pyc
 .DS_Store
 backend/ml/artifacts/model.pkl
+ml_pipeline/artifacts/model.pkl
