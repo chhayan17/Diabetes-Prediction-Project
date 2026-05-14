@@ -1,0 +1,15 @@
+
+> diabetes-prediction-frontend@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.3
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1429ms
+ ✓ Compiled /login in 470ms (783 modules)
+ GET /login 200 in 587ms
+ ✓ Compiled / in 312ms (789 modules)
+ GET / 200 in 398ms
+ ✓ Compiled /register in 229ms (799 modules)
